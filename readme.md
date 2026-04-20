@@ -23,7 +23,7 @@
 > 适用：层级发散、概念拆解。 - 声明：`mindmap`。 - ⚠️高危：层级结构仅能通过纯空格缩进实现。绝对禁止使用 `- ` 或 `* ` 等任何 Markdown 列表符号。
 
 ## 7. 图标类型三：象限图（Quadrant chart），由于Mermaid还不支持中文的象限图，所有图表元素必须使用英文。
-For Chart Type 3: Quadrant chart, which is applicable for two-variable four-quadrant distribution and decision evaluation, I should use English for all chart elements. The declaration is `quadrantChart`. The syntax requires defining `x-axis` and `y-axis` poles (e.g., `Low --> High`), naming `quadrant-1` to `4`. Data points must be in `Item: [x, y]` format (decimals between 0 and 1).
+> For Chart Type 3: Quadrant chart, which is applicable for two-variable four-quadrant distribution and decision evaluation, I should use English for all chart elements. The declaration is `quadrantChart`. The syntax requires defining `x-axis` and `y-axis` poles (e.g., `Low --> High`), naming `quadrant-1` to `4`. Data points must be in `Item: [x, y]` format (decimals between 0 and 1).
 
 ## 8. 图表类型四：XY图表
 > 适用：二维数值趋势与对比分析。 - 声明：`xychart-beta`。 - 语法：需明确定义`x-axis`与`y-axis`，数据列通过`bar [数组]`或`line [数组]`呈现。
